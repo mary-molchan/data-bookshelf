@@ -33,6 +33,7 @@ This repository brings together learning resources across the full data value ch
 | [Algorithms Illuminated 1 TIM ROUGHGARDEN](books/Algorithms_Illuminated_1_TIM_ROUGHGARDEN.pdf) | `Algorithms_Illuminated_1_TIM_ROUGHGARDEN.pdf` |
 | [Algorithms Illuminated 2 TIM ROUGHGARDEN](books/Algorithms_Illuminated_2_TIM_ROUGHGARDEN.pdf) | `Algorithms_Illuminated_2_TIM_ROUGHGARDEN.pdf` |
 | [Applied Data Science IAN LANGMORE](books/Applied_Data_Science_IAN_LANGMORE.pdf) | `Applied_Data_Science_IAN_LANGMORE.pdf` |
+| [Big Data on Kubernetes A practical guide to building efficient and scalable data solutions (2024)](books/Big%20Data%20on%20Kubernetes%20-%20A%20practical%20guide%20to%20building%20efficient%20and%20scalable%20data%20solutions%20%282024%29.pdf) | `Big Data on Kubernetes - A practical guide to building efficient and scalable data solutions (2024).pdf` |
 | [Big Data Principles NATHAN MARZ](books/Big_Data_Principles_NATHAN_MARZ.pdf) | `Big_Data_Principles_NATHAN_MARZ.pdf` |
 | [BioPython JEFF CHANG](books/BioPython_JEFF_CHANG.pdf) | `BioPython_JEFF_CHANG.pdf` |
 | [Building Data Warehouse WILLIAM INMON](books/Building_Data_Warehouse%20_WILLIAM_INMON.pdf) | `Building_Data_Warehouse _WILLIAM_INMON.pdf` |
